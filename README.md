@@ -39,30 +39,30 @@ I build LLM-powered products for small businesses that don't trust the model bli
 ![Most Used Languages](./profile/top-langs.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-616%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-618%20hrs%209%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Markdown                 12 hrs 32 mins      █████████░░░░░░░░░░░░░░░░   35.33 % 
-JSON                     7 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   21.05 % 
-Python                   5 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
-Other                    5 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.68 % 
-TypeScript               2 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.01 % 
+Markdown                 9 hrs 49 mins       ████████░░░░░░░░░░░░░░░░░   33.34 % 
+JSON                     6 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   21.45 % 
+Other                    5 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   19.32 % 
+Python                   4 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
+TypeScript               2 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
 
 🔥 Editors: 
-Claude Code              29 hrs 42 mins      █████████████████████░░░░   83.74 % 
-Codex Vscode             3 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
-Codex CLI                1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
-VS Code                  1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
+Claude Code              23 hrs 41 mins      ████████████████████░░░░░   80.42 % 
+Codex Vscode             3 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.02 % 
+Codex CLI                1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
+VS Code                  1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
 
 🐱‍💻 Projects: 
-Obsidian-vault-cpp       16 hrs 16 mins      ███████████░░░░░░░░░░░░░░   45.87 % 
-daylog                   5 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.32 % 
-AI-инженер               4 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
-ai-2026-13               4 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.27 % 
-artefacts                1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.33 % 
+Obsidian-vault-cpp       13 hrs 31 mins      ███████████░░░░░░░░░░░░░░   45.91 % 
+AI-инженер               4 hrs 34 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
+daylog                   3 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.10 % 
+ai-2026-13               3 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
+shoptet                  1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -78,6 +78,6 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 07:45:33 UTC
+ Last Updated on 30/11/2026 08:46:36 UTC
 <!--END_SECTION:waka-->
 </details>
