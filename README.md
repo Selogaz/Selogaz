@@ -45,25 +45,25 @@ I build LLM-powered products for small businesses that don't trust the model bli
 
 ```text
 💬 Programming Languages: 
-Markdown                 14 hrs 9 mins       ████████████████░░░░░░░░░   64.98 % 
-Python                   2 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.10 % 
-Other                    2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
-TypeScript               1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
-Text                     40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
+Markdown                 9 hrs 17 mins       ██████████████░░░░░░░░░░░   57.12 % 
+Python                   2 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.53 % 
+Other                    2 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.94 % 
+TypeScript               1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
+Text                     31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
 
 🔥 Editors: 
-Claude Code              18 hrs 29 mins      █████████████████████░░░░   84.89 % 
-VS Code                  1 hr 51 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
-Codex Vscode             46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
-Codex Exec               39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
-Opencode Cli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+Claude Code              12 hrs 59 mins      ████████████████████░░░░░   79.81 % 
+VS Code                  1 hr 51 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.39 % 
+Codex Vscode             46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.75 % 
+Codex Exec               39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 % 
+Opencode Cli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 🐱‍💻 Projects: 
-Obsidian-vault-cpp       16 hrs 38 mins      ███████████████████░░░░░░   76.34 % 
-wirsup-migration         2 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
-DnD-backend              59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
-artefacts                55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
-ai-2026-13               11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+Obsidian-vault-cpp       11 hrs 7 mins       █████████████████░░░░░░░░   68.37 % 
+wirsup-migration         2 hrs 55 mins       █████░░░░░░░░░░░░░░░░░░░░   18.02 % 
+DnD-backend              59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.09 % 
+artefacts                55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
+ai-2026-13               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -79,6 +79,6 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 11:03:25 UTC
+ Last Updated on 09/12/2026 11:45:36 UTC
 <!--END_SECTION:waka-->
 </details>
