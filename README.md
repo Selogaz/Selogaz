@@ -45,25 +45,21 @@ I build LLM-powered products for small businesses that don't trust the model bli
 
 ```text
 💬 Programming Languages: 
-Markdown                 6 hrs 30 mins       █████████████░░░░░░░░░░░░   53.97 % 
-Python                   2 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   18.00 % 
-Other                    1 hr 57 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
-TypeScript               31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.38 % 
-Text                     27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
+Markdown                 10 hrs 29 mins      ███████████████░░░░░░░░░░   61.33 % 
+Other                    2 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.06 % 
+JSON                     1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
+Git Config               41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+Python                   27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
 
 🔥 Editors: 
-Claude Code              10 hrs 27 mins      ██████████████████████░░░   86.58 % 
-VS Code                  43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
-Codex Exec               39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
-Codex Vscode             14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
-Opencode Cli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+Claude Code              17 hrs 5 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-Obsidian-vault-cpp       7 hrs 9 mins        ███████████████░░░░░░░░░░   59.30 % 
-wirsup-migration         2 hrs 55 mins       ██████░░░░░░░░░░░░░░░░░░░   24.29 % 
-artefacts                1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
-DnD-backend              27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
-sladko                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
+Obsidian-vault-cpp       11 hrs              ████████████████░░░░░░░░░   64.43 % 
+wirsup-migration         4 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   24.39 % 
+artefacts                1 hr 30 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
+sladko                   17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
+zotlit-epub              6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -79,6 +75,6 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 14:39:05 UTC
+ Last Updated on 11/12/2026 15:28:32 UTC
 <!--END_SECTION:waka-->
 </details>
