@@ -45,21 +45,21 @@ I build LLM-powered products for small businesses that don't trust the model bli
 
 ```text
 💬 Programming Languages: 
-Markdown                 10 hrs 29 mins      ███████████████░░░░░░░░░░   61.33 % 
-Other                    2 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.06 % 
-JSON                     1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
-Git Config               41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
-Python                   27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
+Markdown                 7 hrs 58 mins       ███████████████░░░░░░░░░░   58.17 % 
+Other                    2 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
+JSON                     1 hr 38 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
+Git Config               41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
+Python                   27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
 
 🔥 Editors: 
-Claude Code              17 hrs 5 mins       █████████████████████████   100.00 % 
+Claude Code              13 hrs 42 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-Obsidian-vault-cpp       11 hrs              ████████████████░░░░░░░░░   64.43 % 
-wirsup-migration         4 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   24.39 % 
-artefacts                1 hr 30 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
-sladko                   17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
-zotlit-epub              6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+Obsidian-vault-cpp       9 hrs 37 mins       ██████████████████░░░░░░░   70.18 % 
+wirsup-migration         3 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   22.65 % 
+artefacts                34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
+sladko                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 % 
+zotlit-epub              6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -75,6 +75,6 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 11/12/2026 15:28:32 UTC
+ Last Updated on 12/12/2026 14:56:47 UTC
 <!--END_SECTION:waka-->
 </details>
