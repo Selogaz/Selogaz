@@ -39,30 +39,30 @@ I build LLM-powered products for small businesses that don't trust the model bli
 ![Most Used Languages](./profile/top-langs.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-657%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-662%20hrs%206%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Markdown                 7 hrs 30 mins       █████████████░░░░░░░░░░░░   50.90 % 
-CSS                      3 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   22.19 % 
-Other                    2 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.10 % 
-Python                   27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
-HTML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
+Markdown                 7 hrs 28 mins       █████████████░░░░░░░░░░░░   52.21 % 
+CSS                      3 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   22.86 % 
+Other                    2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
+Python                   27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
+HTML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.05 % 
 
 🔥 Editors: 
-Claude Code              14 hrs 14 mins      ████████████████████████░   96.47 % 
-OpenCode                 15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
-VS Code                  13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.50 % 
-Opencode Cli             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
+Claude Code              13 hrs 48 mins      ████████████████████████░   96.36 % 
+OpenCode                 15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+VS Code                  13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+Opencode Cli             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
 
 🐱‍💻 Projects: 
-Obsidian-vault-cpp       7 hrs 25 mins       █████████████░░░░░░░░░░░░   50.24 % 
-dnd-game-web             3 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   25.23 % 
-wirsup-migration         3 hrs 6 mins        █████░░░░░░░░░░░░░░░░░░░░   21.02 % 
-sladko                   17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
-artefacts                11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
+Obsidian-vault-cpp       6 hrs 57 mins       ████████████░░░░░░░░░░░░░   48.58 % 
+dnd-game-web             3 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   26.14 % 
+wirsup-migration         3 hrs 6 mins        █████░░░░░░░░░░░░░░░░░░░░   21.66 % 
+sladko                   17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
+artefacts                11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -78,6 +78,6 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 13:39:36 UTC
+ Last Updated on 14/12/2026 14:36:41 UTC
 <!--END_SECTION:waka-->
 </details>
