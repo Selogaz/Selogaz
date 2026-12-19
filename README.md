@@ -45,22 +45,22 @@ I build LLM-powered products for small businesses that don't trust the model bli
 
 ```text
 💬 Programming Languages: 
-CSS                      3 hrs 16 mins       ███████████░░░░░░░░░░░░░░   45.70 % 
-Markdown                 3 hrs               ██████████░░░░░░░░░░░░░░░   41.89 % 
-Other                    37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
-TypeScript               15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+CSS                      3 hrs 16 mins       ████████████████████░░░░░   78.23 % 
+Markdown                 34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
+TypeScript               15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
+Other                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
+HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 58 mins       █████████████████░░░░░░░░   69.35 % 
-Opencode Cli             1 hr                ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
-VS Code                  55 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.95 % 
-OpenCode                 15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
+Claude Code              3 hrs 40 mins       ██████████████████████░░░   87.55 % 
+OpenCode                 15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
+VS Code                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
+Opencode Cli             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
 
 🐱‍💻 Projects: 
-dnd-game-web             3 hrs 44 mins       █████████████░░░░░░░░░░░░   52.26 % 
-Obsidian-vault-cpp       3 hrs 22 mins       ████████████░░░░░░░░░░░░░   47.14 % 
-exuberance               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
+dnd-game-web             3 hrs 44 mins       ██████████████████████░░░   89.45 % 
+Obsidian-vault-cpp       23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
+exuberance               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -76,6 +76,6 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 05:40:56 UTC
+ Last Updated on 19/12/2026 05:30:32 UTC
 <!--END_SECTION:waka-->
 </details>
