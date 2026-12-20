@@ -45,22 +45,14 @@ I build LLM-powered products for small businesses that don't trust the model bli
 
 ```text
 💬 Programming Languages: 
-CSS                      3 hrs 16 mins       ████████████████████░░░░░   78.23 % 
-Markdown                 34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
-TypeScript               15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
-Other                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Other                    1 min               █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 40 mins       ██████████████████████░░░   87.55 % 
-OpenCode                 15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
-VS Code                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
-Opencode Cli             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
+Claude Code              1 min               █████████████████░░░░░░░░   68.36 % 
+Opencode Cli             0 secs              ████████░░░░░░░░░░░░░░░░░   31.64 % 
 
 🐱‍💻 Projects: 
-dnd-game-web             3 hrs 44 mins       ██████████████████████░░░   89.45 % 
-Obsidian-vault-cpp       23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
-exuberance               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+dnd-game-web             1 min               █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -76,6 +68,6 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 19/12/2026 05:30:32 UTC
+ Last Updated on 20/12/2026 05:24:56 UTC
 <!--END_SECTION:waka-->
 </details>
