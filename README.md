@@ -45,14 +45,13 @@ I build LLM-powered products for small businesses that don't trust the model bli
 
 ```text
 💬 Programming Languages: 
-Other                    1 min               █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Claude Code              1 min               █████████████████░░░░░░░░   68.36 % 
-Opencode Cli             0 secs              ████████░░░░░░░░░░░░░░░░░   31.64 % 
+Opencode Cli             0 secs              █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-dnd-game-web             1 min               █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -68,6 +67,6 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 05:24:56 UTC
+ Last Updated on 21/12/2026 05:58:05 UTC
 <!--END_SECTION:waka-->
 </details>
