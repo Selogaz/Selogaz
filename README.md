@@ -45,13 +45,22 @@ I build LLM-powered products for small businesses that don't trust the model bli
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+Markdown                 13 hrs 57 mins      █████████████░░░░░░░░░░░░   50.37 % 
+Other                    6 hrs 56 mins       ██████░░░░░░░░░░░░░░░░░░░   25.07 % 
+JSON                     3 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
+Text                     1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
+JavaScript               33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
 
 🔥 Editors: 
-Opencode Cli             0 secs              █████████████████████████   100.00 % 
+Claude Code              22 hrs              ████████████████████░░░░░   79.46 % 
+VS Code                  5 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   20.54 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+Obsidian-vault-cpp       18 hrs 25 mins      █████████████████░░░░░░░░   66.50 % 
+ai-2026-13               6 hrs 34 mins       ██████░░░░░░░░░░░░░░░░░░░   23.75 % 
+wirsup-migration         1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
+dnd-frontend             20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+DnD-backend              16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -67,6 +76,6 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 07:29:32 UTC
+ Last Updated on 30/12/2026 06:55:36 UTC
 <!--END_SECTION:waka-->
 </details>
