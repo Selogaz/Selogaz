@@ -39,28 +39,28 @@ I build LLM-powered products for small businesses that don't trust the model bli
 ![Most Used Languages](./profile/top-langs.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-662%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-666%20hrs%201%20min-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Markdown                 13 hrs 57 mins      █████████████░░░░░░░░░░░░   50.37 % 
-Other                    6 hrs 56 mins       ██████░░░░░░░░░░░░░░░░░░░   25.07 % 
-JSON                     3 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
-Text                     1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
-JavaScript               33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
+Markdown                 13 hrs 9 mins       ██████████████░░░░░░░░░░░   57.66 % 
+Other                    4 hrs 46 mins       █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
+JSON                     2 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
+Text                     1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+JavaScript               33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
 
 🔥 Editors: 
-Claude Code              22 hrs              ████████████████████░░░░░   79.46 % 
-VS Code                  5 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   20.54 % 
+Claude Code              18 hrs 58 mins      █████████████████████░░░░   83.13 % 
+VS Code                  3 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
 
 🐱‍💻 Projects: 
-Obsidian-vault-cpp       18 hrs 25 mins      █████████████████░░░░░░░░   66.50 % 
-ai-2026-13               6 hrs 34 mins       ██████░░░░░░░░░░░░░░░░░░░   23.75 % 
-wirsup-migration         1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
-dnd-frontend             20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
-DnD-backend              16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+Obsidian-vault-cpp       16 hrs 15 mins      ██████████████████░░░░░░░   71.18 % 
+ai-2026-13               4 hrs 42 mins       █████░░░░░░░░░░░░░░░░░░░░   20.65 % 
+wirsup-migration         1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
+dnd-frontend             20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+DnD-backend              16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -76,6 +76,6 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 06:55:36 UTC
+ Last Updated on 31/12/2026 06:57:46 UTC
 <!--END_SECTION:waka-->
 </details>
