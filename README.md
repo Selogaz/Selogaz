@@ -45,22 +45,22 @@ I build LLM-powered products for small businesses that don't trust the model bli
 
 ```text
 💬 Programming Languages: 
-Markdown                 13 hrs 9 mins       ██████████████░░░░░░░░░░░   57.66 % 
-Other                    4 hrs 46 mins       █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
-JSON                     2 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
-Text                     1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-JavaScript               33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
+Markdown                 9 hrs 50 mins       █████████████░░░░░░░░░░░░   52.16 % 
+Other                    4 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   21.89 % 
+JSON                     2 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
+Text                     1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
+JavaScript               33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
 
 🔥 Editors: 
-Claude Code              18 hrs 58 mins      █████████████████████░░░░   83.13 % 
-VS Code                  3 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
+Claude Code              15 hrs 23 mins      ████████████████████░░░░░   81.56 % 
+VS Code                  3 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
 
 🐱‍💻 Projects: 
-Obsidian-vault-cpp       16 hrs 15 mins      ██████████████████░░░░░░░   71.18 % 
-ai-2026-13               4 hrs 42 mins       █████░░░░░░░░░░░░░░░░░░░░   20.65 % 
-wirsup-migration         1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
-dnd-frontend             20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
-DnD-backend              16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+Obsidian-vault-cpp       12 hrs 42 mins      █████████████████░░░░░░░░   67.35 % 
+ai-2026-13               4 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   23.02 % 
+wirsup-migration         1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
+dnd-frontend             20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.78 % 
+DnD-backend              13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -76,6 +76,6 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 06:57:46 UTC
+ Last Updated on 01/01/2027 07:22:04 UTC
 <!--END_SECTION:waka-->
 </details>
